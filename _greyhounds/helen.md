@@ -10,4 +10,4 @@ pic: helen.jpg
 pending: no
 medicalhold: no
 ---
-littermate to Iris 💙
+Sweet Helen is sister to Iris and Daphne. She seems to be the shy one of the trio, but is becoming more playful and affectionate as time goes on.  She would love to be adopted with her sister, but it is not a requirement.  Helen is a petite thing, only about 50 lbs, with golden eyes that tug at your heartstrings. 
