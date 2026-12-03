@@ -7,6 +7,7 @@ color: black
 sex: male
 dob: 2023-08-09
 pic: timmy.jpg
-pending: yes
+pending: no
+medicalhold: no
 ---
 Curious Aussie boy 
