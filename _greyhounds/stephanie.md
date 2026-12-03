@@ -7,7 +7,8 @@ color: black
 sex: female
 dob: 2023-01-03
 pic: stephanie.jpg
-pending: yes
+pending: no
 cats: no
+medicalhold: no
 ---
 Classic black beauty!
