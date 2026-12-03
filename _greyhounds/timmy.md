@@ -1,11 +1,12 @@
 ---
 layout: greyhound
 date: 2026-11-05
-category: comingsoon
+category: available
 title: Timmy
 color: black
 sex: male
 dob: 2023-08-09
 pic: timmy.jpg
+pending: yes
 ---
 Curious Aussie boy 
