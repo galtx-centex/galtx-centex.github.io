@@ -7,7 +7,7 @@ url: "https://galtx-centex.org"
 
 # Build settings
 permalink: pretty
-exclude: ["vendor", "script", "Rakefile", "Gemfile*", "README*"]
+exclude: ["vendor", "node_modules", "script", "Rakefile", "Gemfile*", "README*"]
 collections:
   greyhounds:
     output: true
