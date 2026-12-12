@@ -1,7 +1,7 @@
 ---
 layout: greyhound
 date: 2026-11-05
-category: available
+category: adopted
 title: Stephanie
 color: black
 sex: female
@@ -10,5 +10,6 @@ pic: stephanie.jpg
 pending: yes
 cats: no
 medicalhold: no
+doa: 2026-12-12
 ---
 Classic black beauty!
