@@ -6,5 +6,6 @@ title: Freckles
 color: white w brindle
 sex: male
 dob: 2024-01-16
+pic: freckles.jpg
 ---
 Friendly fellow!
