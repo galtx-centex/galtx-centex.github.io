@@ -6,5 +6,6 @@ title: Magic
 color: blue
 sex: male
 dob: 2023-02-14
+pic: magic.jpg
 ---
 Do you believe in Magic?
