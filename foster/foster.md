@@ -29,10 +29,7 @@ permalink: /foster/
 to land. If you have considered fostering, NOW is the time to make a difference in a greyhound's
 life.
 
-GALT-Central Texas ALWAYS needs caring foster homes (with or without cats!). GALT-Central Texas provides the
-basic supplies; you provide lessons on home life, bed, safety, warmth, affection, and
-training for becoming someone's forever companion. [Tomlinson's](http://www.tomlinsons.com/)
-has generously donated food for our foster families, so now there is absolutely no monetary cost to fostering.
+GALT-Central Texas ALWAYS needs caring foster homes (with or without cats!). GALT-Central Texas provides the basic supplies; you provide lessons on home life, bed, safety, warmth, affection, and training for becoming someone's forever companion. Volunteering shouldn’t come at a cost, so now your first bag of dog food can be reimbursed by GALT.
 
 Greyhounds are very intelligent and learn very quickly, particularly when given daily
 affection.  During the time they are in foster care, the greyhounds are taken to the
