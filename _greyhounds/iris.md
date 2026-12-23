@@ -7,6 +7,9 @@ color: red fawn
 sex: female
 dob: 2025-01-12
 pic: iris.jpg
+pics:
+  - helen_and_iris_2.jpg
+  - helen_and_iris.jpg
 pending: no
 medicalhold: no
 ---
